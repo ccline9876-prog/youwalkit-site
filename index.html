@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YouWalkIt — Walk the job. Talk. Get the report.</title>
+<meta name="description" content="YouWalkIt turns a jobsite walk into a finished daily report, punch list or condition report. Talk while you walk, take photos, and the document writes itself — in your words.">
+<style>
+  :root{
+    --navy:#1B3A5C;
+    --navy-deep:#14293F;
+    --teal:#2AA4A4;
+    --ink:#1a1a1a;
+    --grey:#5c6672;
+    --line:#e2e6ea;
+    --bg:#ffffff;
+    --soft:#f6f8fa;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.55;
+    font-size:17px;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:0 24px}
+  header{border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+  .brand{font-weight:800;font-size:19px;letter-spacing:.02em;color:var(--navy);text-decoration:none}
+  .brand span{color:var(--teal)}
+  nav a{color:var(--grey);text-decoration:none;font-size:15px;margin-left:22px}
+  nav a:hover{color:var(--navy)}
+
+  .hero{padding:72px 0 56px;border-bottom:1px solid var(--line)}
+  h1{
+    font-size:42px;line-height:1.15;margin:0 0 20px;color:var(--navy);
+    letter-spacing:-0.02em;font-weight:800;
+  }
+  .lede{font-size:20px;color:var(--grey);margin:0 0 28px;max-width:640px}
+  .note{font-size:15px;color:var(--grey)}
+
+  section{padding:56px 0;border-bottom:1px solid var(--line)}
+  h2{font-size:15px;text-transform:uppercase;letter-spacing:.08em;color:var(--teal);margin:0 0 22px;font-weight:700}
+  h3{font-size:19px;margin:0 0 8px;color:var(--navy)}
+  p{margin:0 0 18px}
+
+  .grid{display:grid;gap:34px}
+  @media(min-width:680px){.grid{grid-template-columns:1fr 1fr;gap:34px 44px}}
+  .item p{color:var(--grey);margin:0;font-size:16px}
+
+  .steps{counter-reset:s;list-style:none;padding:0;margin:0}
+  .steps li{counter-increment:s;position:relative;padding-left:46px;margin-bottom:24px}
+  .steps li::before{
+    content:counter(s);position:absolute;left:0;top:1px;
+    width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;
+  }
+  .steps strong{display:block;color:var(--navy);font-size:17px}
+  .steps span{color:var(--grey);font-size:16px}
+
+  .pull{
+    background:var(--soft);border-left:3px solid var(--teal);
+    padding:22px 24px;margin:0;border-radius:0 6px 6px 0;
+  }
+  .pull p{margin:0;color:var(--navy);font-size:17px}
+
+  footer{padding:40px 0 60px;color:var(--grey);font-size:15px}
+  footer a{color:var(--grey)}
+  .foot-brand{color:var(--navy);font-weight:700}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="/">YOU<span>WALK</span>IT</a>
+    <nav>
+      <a href="/privacy.html">Privacy</a>
+      <a href="mailto:support@youwalkit.com">Support</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>Walk the job. Talk.<br>The report writes itself.</h1>
+    <p class="lede">YouWalkIt turns a site walk into a finished daily report, punch list or condition report — built from what you actually said and the photos you actually took.</p>
+    <p class="note">iPhone. Coming to the App Store.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><strong>Start a walk</strong><span>Pick the project, pick the kind of walk. Your rooms are already there.</span></li>
+      <li><strong>Talk and shoot</strong><span>Say what you see and photograph it. Keep moving. It records while you walk.</span></li>
+      <li><strong>Review</strong><span>Every item in one place before anything is filed. Fix a room, settle a count, mark a section as nothing to report.</span></li>
+      <li><strong>Send the document</strong><span>A daily report, punch list or condition report as a PDF, with your company's letterhead and your photos beside the work they belong to.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What it won't do</h2>
+    <div class="pull">
+      <p>It doesn't invent. No defect you didn't see, no count you didn't give, no conclusion you didn't draw, and no "everything looks fine" on a section nobody checked. Your photographs are never read by a machine — they're evidence, not input. Where the app can't be sure, it asks you instead of guessing.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Built for</h2>
+    <div class="grid">
+      <div class="item">
+        <h3>Daily reports</h3>
+        <p>Crews on site, what was done, what's in progress, weather, safety, and the day's photos grouped under the areas they came from.</p>
+      </div>
+      <div class="item">
+        <h3>Punch lists</h3>
+        <p>Items with their room, trade and photo, numbered and tracked to close. Export as PDF or Excel with the photos embedded.</p>
+      </div>
+      <div class="item">
+        <h3>Condition reports</h3>
+        <p>Existing-site walks recorded as findings and observations, with the dates the conditions were seen.</p>
+      </div>
+      <div class="item">
+        <h3>RFIs and change orders</h3>
+        <p>Raise an RFI from the walk, with the words you said and the photo you took attached to it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><span class="foot-brand">YouWalkIt</span><br>
+    Questions or problems: <a href="mailto:support@youwalkit.com">support@youwalkit.com</a><br>
+    <a href="/privacy.html">Privacy Policy</a></p>
+    <p>&copy; 2026 Syture LLC. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
